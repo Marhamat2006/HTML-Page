@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internet Web page- HTML - Web dev</title>
+</head>
+<!--Marhamat Abed-->
+<!--Oct 8, 2024-->
+
+<!-- Background and text color-->
+
+<style>      
+    body {
+        background-color: white;
+        color: blue;
+    }  
+    
+    #internet {
+        position:absolute;
+        right:450px;
+        bottom:690px;
+    }
+
+
+    #image2 {
+        position:relative;
+        top:2px;
+        left:1050px;
+    }
+
+    a.button { 
+        display: inline-black;
+        font-family: Verdana;
+        background-color: blue;
+        color: white;
+        text-decoration: none;
+        padding:3px 3px;
+        border-radius:6px;
+        box-shadow: rgba(0,0,0,.5)6px 6px 10px;
+    }
+
+    a:hover {
+        background-color: rgb(164, 45, 191);
+    }
+
+    .hover-internet {
+        width: 250px; 
+        transition: transform 0.2s, opacity 0.2s; 
+    }
+
+    .hover-internet:hover {
+        transform: scale(1.2); 
+        opacity: 0.7; 
+    }
+
+    .hover-image1 {
+        width: 200px; 
+        transition: transform 0.2s, opacity 0.2s; 
+    }
+
+    .hover-image1:hover {
+        transform: scale(1.2); 
+        opacity: 0.7; 
+    }
+
+    .hover-image2 {
+        width: 200px; 
+        transition: transform 0.2s, opacity 0.2s; 
+    }
+
+    .hover-image2:hover {
+        transform: scale(1.2); 
+        opacity: 0.7; 
+    }
+
+
+</style>
+
+<body>
+<!--Logo png-->
+<img src="images/Logo.png" class= "hover-image1" width="100"  alt="Logo">
+<img src="images/Logo.png" class= "hover-image2" id="image2" width="100"  alt="Logo">
+
+    <!-- Bold my text and place it on center of the page-->
+
+    <a class="button" id="internet" href="https://internet.com" target="_blank" >
+        <h1><strong>WELCOME TO INTERNET 1995!</strong></h1>
+    </a>
+    
+    <!--The Black line, separating the heading and description -->
+    <hr size="3" width="900" color="black">
+
+    <!-- A table and URL-->
+    <table border="1" cellpadding="5" cellspacing="1">
+        <tr>
+        <td> <a class = "button" id="News" href="https://www.cnn.com/world" target="_blank" >News</a></td>
+        <td> <a class = "button" id="Book" href="https://books.google.ca" target="_blank" >Book</a></td>
+        <td> <a class = "button" id="Music" href="https://www.ccmusic.com" target="_blank" >Music</a></td>
+        <td> <a class = "button" id="Vogue" href="https://www.vogue.com/article/90s-fashion-history" target="_blank" >Vogue</a></td>
+        <td> <a class = "button" id="Video Games"href="https://www.giantbomb.com/profile/akira_chimera/lists/the-best-games-from-1995/85653/" target="_blank"  >Video Games</a></td>
+        </tr>
+    
+    <!-- Paragraph -->
+    <p align="center">
+        The Internet is a vast network that connects computers all over the world.<br>
+        Through the Internet, people can share information and communicate from anywhere with an Internet connection.
+    </p>
+   
+    <br>
+    <!-- Image -->
+    <p align="center">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-R1R9c59tTTHkuacg8QlC85ks5RNNew3aGA&s" class="hover-internet" width="800" height="160">
+    </p>
+
+    <br>
+    <strong><p style="font-size: 18px;">Some fact about internet:</p></strong>
+    <ul>
+        <li style="font-size: 15px;">The Internet comprises technologies developed by numerous individuals and organizations.</li>
+        <li style="font-size: 15px;">A significant contributor to its development was Robert W. Taylor</li>
+        <li style="font-size: 15px;">The Internet operates via a network of connections that link devices globally through telephone lines.</li>
+        <li style="font-size: 15px;">Internet service providers offer users access to the Internet.</li>
+    </ul>
+
+    <br>
+
+    <strong><p style="font-size: 18px;">How does internet helps us:</p></strong>
+    <ul>
+        <li style="font-size: 15px;">Instant access to information</li>
+        <li style="font-size: 15px;">Easy global communication</li>
+        <li style="font-size: 15px;">Entertainment (streaming, gaming)</li>
+        <li style="font-size: 15px;">News and real-time updates and many more....</li>
+    </ul>
+
+    <p style="font-size: 15px;">You can get access to it now:</p>
+
+    <!-- Another URL-->
+    <a class="button" id="Go To This Link To Learn More about internet!" href="https://www.britannica.com/technology/Internet" target="_blank" > Go To This Link To Learn More about internet!</a>
+        <br>Or click down here to access to anything you are interested to know!
+
+</body>
+</html>
